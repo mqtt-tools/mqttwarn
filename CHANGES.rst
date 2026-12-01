@@ -7,6 +7,7 @@ in progress
 ===========
 
 - Verified on Python 3.15
+- Dependencies: Updated to `desktop-notifier` v6
 
 2026-07-13 0.36.1
 =================

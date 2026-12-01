@@ -63,7 +63,7 @@ extras = {
         "standard-nntplib<4",
     ],
     "desktopnotify": [
-        "desktop-notifier<4",
+        "desktop-notifier<7",
     ],
     "pastebinpub": [
         "Pastebin>=1.1.2",
