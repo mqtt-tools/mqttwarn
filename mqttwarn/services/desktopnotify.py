@@ -10,7 +10,7 @@ import json
 import typing as t
 import asyncio
 
-from desktop_notifier import DesktopNotifier, Urgency, Button, ReplyField  # ty: ignore[unresolved-import,unused-ignore-comment,unused-ignore-comment]
+from desktop_notifier import DesktopNotifier, Urgency, Button, ReplyField, DEFAULT_SOUND
 
 from mqttwarn.model import Service, ProcessorItem, Struct
 
@@ -28,7 +28,7 @@ def is_json(msg: t.Union[str, bytes]) -> bool:
    return True
 
 
-async def send_notification(message, title, sound=True):
+async def send_notification(message, title, sound=DEFAULT_SOUND):
    await notify.send(message=message, title=title, sound=sound)
 
 
