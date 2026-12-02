@@ -5,6 +5,7 @@ mqttwarn changelog
 
 in progress
 ===========
+- [udf] Unlock JavaScript for user-defined functions. Thanks, @extremeheat.
 
 - Verified on Python 3.15
 - Dependencies: Updated to `desktop-notifier` v6
